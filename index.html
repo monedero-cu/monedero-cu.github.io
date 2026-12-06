@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#F9F9FA" />
+    <script>
+      // The chosen theme (src/lib/theme.ts) before the first paint, so a dark choice never flashes light
+      try {
+        var t = localStorage.getItem('monedero.theme')
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark')
+        var l = localStorage.getItem('monedero.lang')
+        if (l === 'en') document.documentElement.lang = 'en'
+      } catch (e) {}
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Monedero" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Monedero</title>
+    <script type="module" crossorigin src="/assets/index-BLejs-4h.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-O1F5cHMn.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DIURrO_5.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-e4Aou1Dj.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CAGq3RqE.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
